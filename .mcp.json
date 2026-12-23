@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "blazly": {
+      "type": "http",
+      "url": "https://app.blazly.ai/mcp",
+      "headers": {
+        "Authorization": "Bearer ${user_config.BLAZLY_API_KEY}"
+      }
+    }
+  }
+}
